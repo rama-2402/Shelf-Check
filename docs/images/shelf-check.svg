@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+  <title id="title">How Shelf Check works</title>
+  <desc id="desc">Add items to a storage location, print its QR label, and scan the label to see the current contents.</desc>
+  <rect width="1000" height="360" rx="24" fill="#151719"/>
+  <g font-family="system-ui,Segoe UI,sans-serif">
+    <text x="50" y="71" fill="#ffffff" font-size="44" font-weight="750">Shelf Check</text>
+    <text x="52" y="108" fill="#e3e0df" font-size="19">Know what’s inside before you open the box.</text>
+    <g fill="#242729"><rect x="50" y="146" width="274" height="160" rx="18"/><rect x="363" y="146" width="274" height="160" rx="18"/><rect x="676" y="146" width="274" height="160" rx="18"/></g>
+    <g fill="#ff7843" font-size="15" font-weight="700" letter-spacing="2">
+      <text x="74" y="183">01 / ORGANIZE</text><text x="387" y="183">02 / LABEL</text><text x="700" y="183">03 / SCAN</text>
+    </g>
+    <g fill="#fff" font-size="23" font-weight="700">
+      <text x="74" y="224">Add your items</text><text x="387" y="224">Print a QR label</text><text x="700" y="224">See what’s inside</text>
+    </g>
+    <g fill="#ddd" font-size="16">
+      <text x="74" y="254">Sort by room, cupboard,</text><text x="74" y="277">box, or folder.</text>
+      <text x="387" y="254">Save the label as an image</text><text x="387" y="277">and attach it to the box.</text>
+      <text x="700" y="254">Scan to view the latest</text><text x="700" y="277">inventory for that location.</text>
+    </g>
+  </g>
+</svg>

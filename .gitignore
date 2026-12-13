@@ -1,0 +1,16 @@
+**/.gradle/
+**/.idea/
+**/build/
+**/local.properties
+.build-cache/
+.local-signing/
+**/.local-signing/
+.agents/
+.codex/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.jks.*
+**/__pycache__/
+android/app/libs/zxing-core.jar

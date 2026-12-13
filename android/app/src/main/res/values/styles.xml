@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShelfCheck" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#FF4500</item>
+        <item name="android:colorControlHighlight">#33FF4500</item>
+    </style>
+</resources>

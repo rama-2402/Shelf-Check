@@ -1,0 +1,7 @@
+{
+  "prototype_sha256": "7529597bc8f204cbc3e41fc2261b87a52ccb8351ceb9fd48199794e180ca6d33",
+  "asset_sha256": "0c30f6dd7469d1cbd145018c06c4e9d0e4c6a52e4d8e8e987df49ed638bba9a1",
+  "app": "Shelf Check",
+  "version": "0.6.2",
+  "interface": "approved offline UI with Android platform integrations"
+}

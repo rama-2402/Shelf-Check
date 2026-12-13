@@ -1,0 +1,31 @@
+.storage-label-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.storage-label-actions .scan-shortcut {
+  min-height: 46px;
+  margin: 0;
+  padding: 8px 5px;
+}
+.storage-qr-image {
+  display: block;
+  width: min(100%, 240px);
+  height: auto;
+  margin: 10px auto 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
+.storage-contents { list-style: none; margin: 12px 0 16px; padding: 0; }
+.storage-contents li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.storage-contents small { display: block; color: var(--muted); margin-top: 3px; }
